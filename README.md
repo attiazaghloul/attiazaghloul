@@ -1,38 +1,29 @@
-# 👋 Hi, I'm Attia Zaghloul
+# Deutsch A1 · خطوة بخطوة
 
-🎯 I’m a career switcher to the IT field with 10+ years of experience in medical business development and a strong passion for system integration and networking.
+تطبيق ويب تفاعلي مجاني لتعلّم الألمانية من الصفر حتى مستوى **A1**، مع شرح عربي اختياري ومحتوى أصلي مناسب للمبتدئين.
 
-## 💼 Professional Background
-- Founder of **Tri Health Care** – integrating IT solutions into healthcare services.
-- Experience in network-based solutions, remote tools, and system optimization.
-- Worked in IT integration for diagnostic labs across Egypt.
+## المحتوى
 
-## 🧠 What I Know
-- 🛠️ Cisco Certified Network Associate (CCNA)
-- 💻 Google IT Support Fundamentals (Coursera)
-- 🌐 Network Basics: VPNs (ZeroTier, Hamachi), Remote Tools (AnyDesk, Zoho)
-- 🧠 AI Tools: ChatGPT, Midjourney, Prompt Engineering
-- 🖥️ Microsoft 365, Windows Environments, Cloud Basics
+- 12 وحدة مرتبة تغطي أهم مواقف الحياة اليومية في مستوى A1.
+- 144 كلمة أساسية مع ترجمة عربية، مثال ألماني، وبحث فوري.
+- 12 درس قواعد مبسطًا بالعربية مع أمثلة منطوقة.
+- حوارات ونصوص قراءة وأسئلة فهم لكل وحدة.
+- بطاقات مراجعة تفاعلية و20 تعبيرًا يوميًا جاهزًا.
+- اختبارات قصيرة مع تصحيح فوري وحفظ التقدم محليًا.
+- نطق ألماني عبر Web Speech API ووضع ليلي وتصميم متجاوب.
 
-## 📘 Currently Learning
-- 🇩🇪 German language (B1 – in progress)
-- 🐍 Python for network scripting
-- 🐧 Linux & Server Admin Basics
-- 🌍 Cybersecurity fundamentals
+> المحتوى التعليمي مكتوب خصيصًا للمشروع ولا ينسخ صفحات أو تدريبات أي كتاب تجاري.
 
-## 🚀 I’m looking to collaborate on
-- Open-source network tools
-- Simple IT automation projects
-- Tech-for-healthcare solutions
+## التشغيل محليًا
 
-## 📫 How to reach me
-- 📧 attiazaghloul@gmail.com
-- 🔗 [LinkedIn (Soon)](https://linkedin.com/in/attiazaghloul)
-- 🌐 [Coursera Certificates](https://coursera.org/verify/7DKS4MZQVT2H)
+لا يحتاج التطبيق إلى تثبيت حزم:
 
-## 🌟 Fun fact
-I've built IT solutions for over 30+ medical labs before writing a single line of code!
+```bash
+python3 -m http.server 8742 --directory app
+```
 
----
+ثم افتح <http://localhost:8742>.
 
-> *“Technology is not just hardware and software — it’s about solving real-world problems creatively.”*
+## النشر
+
+يدفع GitHub Actions محتوى مجلد `app` إلى GitHub Pages تلقائيًا عند الدفع إلى `main`.
